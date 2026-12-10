@@ -1,0 +1,24 @@
+name = "dropspin-api"
+main = "worker/index.js"
+compatibility_date = "2026-12-10"
+
+[assets]
+directory = "./admin"
+binding = "ASSETS"
+run_worker_first = ["/api/*"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "dropspin"
+database_id = "REPLACE_WITH_D1_DATABASE_ID"
+migrations_dir = "migrations"
+
+[vars]
+APP_ORIGIN = "https://REPLACE_WITH_YOUR_DOMAIN"
+
+# Add secrets with `wrangler secret put`, never commit their values:
+# TELEGRAM_BOT_TOKEN
+# SESSION_SECRET (32+ random bytes, base64)
+# ADMIN_USERNAME
+# ADMIN_PASSWORD_HASH (see scripts/hash-password.mjs)
+# PAYOUT_ENCRYPTION_KEY (32 random bytes, base64)
