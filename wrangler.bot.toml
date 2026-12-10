@@ -1,0 +1,10 @@
+name = "dropspin-telegram-bot"
+main = "telegram-bot/index.js"
+compatibility_date = "2026-12-10"
+
+[vars]
+MINI_APP_URL = "https://REPLACE_WITH_YOUR_MINI_APP_HOST/"
+
+# Configure these as Cloudflare Worker secrets:
+# TELEGRAM_BOT_TOKEN
+# TELEGRAM_WEBHOOK_SECRET
